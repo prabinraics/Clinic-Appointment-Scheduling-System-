@@ -1,0 +1,420 @@
+/* Modern Medical green CSS */
+:root {
+    /* Nature Green Palette */
+    --primary-color: #2e7d32;
+    /* Forest Green */
+    --secondary-color: #66bb6a;
+    /* Soft Green */
+    --accent-color: #c8e6c9;
+    /* Pale Green */
+    --text-color: #1b5e20;
+    /* Dark Green Text */
+    --text-light: #558b2f;
+    /* Lighter Green/Olive Text */
+    --background: #f1f8e9;
+    /* Very Light Green Background */
+    --white: #ffffff;
+
+    /* Semantic Colors */
+    --success: #43a047;
+    --warning: #ffa726;
+    --danger: #ef5350;
+
+    --border: #dcedc8;
+    /* Light green border */
+    --shadow: 0 4px 6px -1px rgba(46, 125, 50, 0.1), 0 2px 4px -1px rgba(46, 125, 50, 0.06);
+    --shadow-hover: 0 10px 15px -3px rgba(46, 125, 50, 0.15), 0 4px 6px -2px rgba(46, 125, 50, 0.1);
+
+    --radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    background-color: var(--background);
+    color: var(--text-color);
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 15px;
+    flex: 1;
+    /* Pushes footer down */
+}
+
+/* Header & Navigation */
+header {
+    background: var(--white);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(46, 125, 50, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav .logo a {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    border-radius: var(--radius);
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+    background-color: var(--accent-color);
+}
+
+/* Typography */
+h1,
+h2,
+h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.75em;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: var(--secondary-color);
+    border-radius: 2px;
+}
+
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: var(--text-color);
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+input[type="time"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid var(--border);
+    border-radius: var(--radius);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: var(--white);
+    color: var(--text-color);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 4px var(--accent-color);
+}
+
+button,
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    /* Soft Brown Gradient */
+    background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+    color: var(--white);
+    padding: 12px 28px;
+    border: none;
+    cursor: pointer;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px -1px rgba(46, 125, 50, 0.3);
+}
+
+button:hover,
+.button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 12px -1px rgba(46, 125, 50, 0.4);
+    color: white;
+}
+
+button:active,
+.button:active {
+    transform: translateY(0);
+}
+
+button:disabled {
+    background: #dcedc8;
+    color: #558b2f;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    background: var(--white);
+    margin: 25px 0;
+}
+
+table th {
+    background: var(--primary-color);
+    color: var(--white);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    padding: 18px 24px;
+}
+
+table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-light);
+    font-size: 0.95rem;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+table tr:hover td {
+    background-color: var(--background);
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.status-scheduled {
+    background-color: #e3f2fd;
+    /* Light Blue still works well as contrast or stick to earth? Let's keep distinct colors for status */
+    color: #1565c0;
+}
+
+.status-completed {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-cancelled {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+/* Dashboard Cards */
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.stat-box {
+    background: var(--white);
+    padding: 40px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    border: 1px solid transparent;
+}
+
+.stat-box:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--secondary-color);
+}
+
+.stat-box h3 {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stat-box p {
+    font-size: 3.5rem;
+    color: var(--secondary-color);
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* Alerts */
+.alert {
+    padding: 16px;
+    border-radius: var(--radius);
+    margin-bottom: 30px;
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+.alert:not(.error) {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-color: #c8e6c9;
+}
+
+/* Hero Section */
+.hero {
+    /* Soft Beige Gradient */
+    background: linear-gradient(135deg, var(--white), var(--accent-color));
+    padding: 100px 40px;
+    border-radius: 30px;
+    margin-bottom: 60px;
+    text-align: center;
+    box-shadow: var(--shadow);
+}
+
+.hero h1 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: 3.5rem;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto 40px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+    /* Ensures it sticks to bottom if using flex column body */
+    font-size: 0.9rem;
+}
+
+/* Link-like Buttons for POST forms */
+.link-button {
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    padding: 0;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.link-button:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+.link-button.delete {
+    color: var(--danger);
+}
+
+.link-button.complete {
+    color: var(--success);
+}
+
+.link-button.cancel {
+    color: var(--warning);
+}
+
+.link-button:disabled {
+    color: #ccc;
+    cursor: not-allowed;
+    text-decoration: none;
+}
